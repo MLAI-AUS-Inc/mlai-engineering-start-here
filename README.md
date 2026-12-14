@@ -15,6 +15,18 @@ and operational instructions live.
 It does not contain application code, production credentials, or copies of
 service-specific runbooks.
 
+## How to contribute
+
+1. **Create or find a ticket in Plane.** Use the `MLAI_TECH` project. For a
+   larger project, group related tickets in a module inside `MLAI_TECH`.
+2. **Build and test the change.** Follow the repository’s instructions, check
+   the affected workflow and ask an AI agent to review the diff if possible.
+3. **Open a pull request (PR).** Link the ticket, explain what you tested and
+   send the PR link to Callum, Sam or Alan on Slack for review and merge.
+
+[Download the one-page guide (PDF)](mlai-tech-contribution-guide.pdf) ·
+[Read the engineering workflow](ENGINEERING_WORKFLOW.md)
+
 ## First hour
 
 1. Read [`SYSTEM_MAP.md`](SYSTEM_MAP.md) to identify the owning repository.
