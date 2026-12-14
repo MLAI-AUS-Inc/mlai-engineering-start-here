@@ -21,6 +21,20 @@ Before changing another repository:
 5. Keep the change inside the repository that owns it unless the task explicitly
    requires coordinated changes.
 
+## Contribution workflow
+
+Follow the [engineering workflow](ENGINEERING_WORKFLOW.md) for code and docs.
+
+1. Look for the relevant `MLAI_TECH` ticket before editing. For larger changes,
+   check which module groups the related tickets. If a ticket is missing and
+   you lack permission to create it, flag the gap to the contributor.
+2. Run the owning repository’s checks and validate the intended outcome.
+   Record any checks you skipped and why. Verify any AI review suggestions
+   before applying them.
+3. Include the ticket link, related PRs and validation results in the PR
+   description. Prepare a Slack review request for Callum, Sam or Alan.
+   Send it only when explicitly asked.
+
 ## Hard constraints
 
 - Never create, run, or apply a database migration without explicit approval
