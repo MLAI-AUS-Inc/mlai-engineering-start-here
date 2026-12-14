@@ -1,7 +1,7 @@
 ---
 status: current
 owner: MLAI engineering
-last_verified: 2026-08-24
+last_verified: 2026-11-24
 review_interval_days: 90
 ---
 
@@ -21,6 +21,20 @@ Before changing another repository:
 5. Keep the change inside the repository that owns it unless the task explicitly
    requires coordinated changes.
 
+## Contribution workflow
+
+Follow the [engineering workflow](ENGINEERING_WORKFLOW.md) for code and docs.
+
+1. Look for the relevant `MLAI_TECH` ticket before editing. For larger changes,
+   check which module groups the related tickets. If a ticket is missing and
+   you lack permission to create it, flag the gap to the contributor.
+2. Run the owning repository’s checks and validate the intended outcome.
+   Record any checks you skipped and why. Verify any AI review suggestions
+   before applying them.
+3. Include the ticket link, related PRs and validation results in the PR
+   description. Prepare a Slack review request for Callum, Sam or Alan.
+   Send it only when explicitly asked.
+
 ## Hard constraints
 
 - Never create, run, or apply a database migration without explicit approval
@@ -33,6 +47,13 @@ Before changing another repository:
   customer data, or copied production configuration in documentation.
 - Do not infer that a plan, audit, acceptance record, or incident report
   describes current production state.
+
+## Volunteer skills
+
+Use the [skill index](SKILLS.md) to find the requested workflow. Read its
+`SKILL.md` and the shared rules before acting. A request to draft a ticket or
+review a change gives no permission to publish, edit external records or
+send Slack messages.
 
 ## Documentation changes
 
@@ -57,8 +78,12 @@ a documentation edit.
 | `mlai.au` browser UI | `mlai-au` |
 | Shared API, identity, or persistent MLAI product data | `mlai-backend` |
 | Slack-facing agent behavior | `roo` |
-| Buzz deployment experiment | `mlai-chat` (inactive; explicit task required) |
-| Plane deployment experiment | `mlai-plane` and `mlai-plane-edge` (inactive; explicit task required) |
+| Member clients, relay and article publishing | `mlai-chat` |
+| Backend and Roo staging deployment | `platform` |
+| Plane application and staging gateway | `mlai-plane` and `mlai-plane-edge` |
+
+For projects present in both a standalone repository and `platform`, use the
+[checkout guidance](SYSTEM_MAP.md#choosing-a-checkout).
 
 If ownership is unclear, document the ambiguity rather than introducing a new
 cross-service dependency by assumption.
