@@ -27,6 +27,10 @@ service-specific runbooks.
 [Download the one-page guide (PDF)](mlai-tech-contribution-guide.pdf) ·
 [Read the engineering workflow](ENGINEERING_WORKFLOW.md)
 
+Explore the [eight engineering skills](SKILLS.md) or copy a
+[bug ticket](templates/bug-ticket.md) or [feature ticket](templates/feature-ticket.md)
+into Plane. The templates work with or without a coding assistant.
+
 ## First hour
 
 1. Read [`SYSTEM_MAP.md`](SYSTEM_MAP.md) to identify the owning repository.

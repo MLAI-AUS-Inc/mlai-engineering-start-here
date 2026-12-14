@@ -48,6 +48,13 @@ Follow the [engineering workflow](ENGINEERING_WORKFLOW.md) for code and docs.
 - Do not infer that a plan, audit, acceptance record, or incident report
   describes current production state.
 
+## Volunteer skills
+
+Use the [skill index](SKILLS.md) to find the requested workflow. Read its
+`SKILL.md` and the shared rules before acting. A request to draft a ticket or
+review a change gives no permission to publish, edit external records or
+send Slack messages.
+
 ## Documentation changes
 
 When changing architecture or onboarding documentation:
