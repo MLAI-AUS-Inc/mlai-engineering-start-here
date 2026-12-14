@@ -55,8 +55,9 @@ or setup commands remain subject to the explicit migration approval gate.
 
 Check the affected workflow against the outcome in the ticket. Record what
 you tested and any checks you couldn’t run. When possible, ask an AI coding
-agent to review the diff. Verify its suggestions and rerun affected checks
-after making changes.
+agent to review the diff. Check each automated suggestion against the ticket
+scope, repository instructions and current code before applying it. Rerun
+affected checks after making changes.
 
 ## 3. Open a pull request and ask for review
 
@@ -77,8 +78,9 @@ belongs in `MLAI-AUS-Inc`, an upstream repository, or both.
 
 ### Request a human review
 
-Send the PR link to Callum, Sam or Alan on Slack. Include any related PRs
-and mention anything the reviewer needs to check before merging.
+A human reviewer decides whether to merge. Send the PR link to Callum,
+Sam or Alan on Slack. Include any related PRs and mention anything the
+reviewer needs to check before merging.
 
 > Hi Alan, could you review and merge [PR link] for [Plane ticket]? I fixed
 > the event filter and checked that clearing it shows all events again.
